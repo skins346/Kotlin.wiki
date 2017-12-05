@@ -1,7 +1,8 @@
-> Base
+> Basics
 
-* [Project](https://oss.navercorp.com/GP/GP-Android/wiki/Project)
 
-> Architecture
+> Class and Objects
 
-* [MVP](https://oss.navercorp.com/GP/GP-Android/wiki/MVP)
+* [Classes and Inheritance](https://github.com/skins346/Kotlin/wiki/Classes and Inheritance)
+* [Properties and Fields](https://github.com/skins346/Kotlin/wiki/Properties and Fields)
+
