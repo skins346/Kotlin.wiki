@@ -35,5 +35,5 @@ val (name, age) = jane
 println("$name, $age years of age") // prints "Jane, 35 years of age"
 ```
 
-###Standard Data Classes
+### Standard Data Classes
 Pair와 Tripe: data클래스를 라이브러리화 함
