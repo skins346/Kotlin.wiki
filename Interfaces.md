@@ -6,7 +6,7 @@ interface MyInterface {
     }
 }
 ```
-Implementing Interfaces
+### Implementing Interfaces
 ```java
 class Child : MyInterface {
     override fun bar() {
@@ -14,7 +14,7 @@ class Child : MyInterface {
     }
 }
 ```
-Properties in Interfaces
+### Properties in Interfaces
 ```java
 //인터페이스의 프로퍼티는 backing field를 가질 수 없어서 accessor에서 프로퍼티 참조 못함
 interface MyInterface {
