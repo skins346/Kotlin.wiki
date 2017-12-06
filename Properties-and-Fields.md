@@ -69,3 +69,38 @@ public val table: Map<String, Int>
         return _table ?: throw AssertionError("Set to null by another thread")
     }
 ```
+----
+
+### Compile-Time Constants
+4가지 조건 
+ - Top-level이거나 object 멤버여야함
+ - String 이나 primitive type으로 초기화 되어야 함
+ - custom getter가 없어야함 
+```java
+const val SUBSYSTEM_DEPRECATED: String = "This subsystem is deprecated"
+
+@Deprecated(SUBSYSTEM_DEPRECATED) fun foo() { ... }
+```
+
+###Late-Initialized Properties and Variables
+```java
+public class MyTest {
+    lateinit var subject: TestSubject
+
+    @SetUp fun setup() {
+        subject = TestSubject()
+    }
+
+    @Test fun test() {
+        subject.method()  // dereference directly
+    }
+}
+```
+
+### Checking whether a lateinit var is initialized (since 1.2)
+**.isInitialized**: **lateinit va**r가 초기화 됬는지 체크
+```java
+if (foo::bar.isInitialized) {
+    println(foo.bar)
+}
+```
