@@ -18,7 +18,7 @@ fun copyAddress(address: Address): Address {
     return result
 }
 ```
-
+----
 ### Getters and Setters
 ```java
 var stringRepresentation: String
@@ -27,8 +27,8 @@ var stringRepresentation: String
         setDataFromString(value) // parses the string and assigns values to other properties
     }
 ```
-
-**Backing Fields**
+----
+### Backing Fields
 - 코틀린 클래스는 field를 가질 수 없음
 - 'field'라는 식별자를 통해 접근할 수 있는, automatic backing field를 제공함
 - field는 프로퍼티의 accessor에서만 사용 가능함
@@ -38,7 +38,9 @@ var counter = 0
     if (value >= 0) field = value
   }
 ```
-**Backing Fields 생성 조건**
+----
+
+### Backing Fields 생성 조건
 - accessor중 1개라도 기본 구현을 사용하는 경우
 - custom accessor에서 field 식별자를 참조하는 경우
 ```java
@@ -52,7 +54,9 @@ var counter = 0
 val isEmpty: Boolean 
     get() = this.size == 0
 ```
-**Backing Properties**
+----
+
+### Backing Properties
 - "implicit backing field" 방식이 맞지 않는 경우에는 
 - "backing property"를 이용할 수도 있음
 ```java
