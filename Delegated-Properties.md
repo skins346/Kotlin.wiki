@@ -82,5 +82,50 @@ class User {
         newValue > 10 
     }
 }
-
 ```
+
+### Storing Properties in a Map
+```java
+class User(val map: Map<String, Any?>) {
+    val name: String by map
+    val age: Int     by map
+}
+
+val user = User(mapOf(
+    "name" to "John Doe",
+    "age"  to 25
+))
+
+println(user.name) // Prints "John Doe"
+println(user.age)  // Prints 25
+```
+
+```java
+class MutableUser(val map: MutableMap<String, Any?>) {
+    var name: String by map
+    var age: Int     by map
+}
+```
+
+### Local Delegated Properties(since 1.1) 
+??
+
+### Property Delegate Requirements
+- fun앞에 operator 키워드 필요 
+```java
+interface ReadOnlyProperty<in R, out T> {
+    operator fun getValue(thisRef: R, property: KProperty<*>): T
+}
+
+interface ReadWriteProperty<in R, T> {
+    operator fun getValue(thisRef: R, property: KProperty<*>): T
+    operator fun setValue(thisRef: R, property: KProperty<*>, value: T)
+}
+```
+
+### Translation Rules
+?
+
+### Providing a delegate (since 1.1) 
+?
+
