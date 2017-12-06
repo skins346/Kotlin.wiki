@@ -112,6 +112,7 @@ open class AnotherDerived() : Base() {
     final override fun v() {}
 }
 ```
+### Overriding Properties
 ```java
 //Each declared property can be overridden by a property with an initializer or by a property with a getter method.
 open class Foo {
