@@ -23,4 +23,15 @@ val sum = { x: Int, y: Int -> x + y }
 val sum: (Int, Int) -> Int = { x, y -> x + y } //람다를 밖으로 빼서 쓸 수 있음
 ```
 - 람다식에서 return을 명시하지 않으면 마지막 줄이 리턴됨
-- return을 명시하려면 
+- return을 명시하려면 return@ 사용
+```java
+ints.filter {
+    val shouldFilter = it > 0 
+    shouldFilter
+}
+
+ints.filter {
+    val shouldFilter = it > 0 
+    return@filter shouldFilter
+}
+```
