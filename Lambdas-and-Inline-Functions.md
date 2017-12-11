@@ -35,3 +35,12 @@ ints.filter {
     return@filter shouldFilter
 }
 ```
+
+----
+### Inline Functions
+함수가 인라인 된다: 함수를 호출하는 코드를 함수를 호출하는 바이트 코드 대신에 함수 본문을 번역한 바이트 코드로 컴파일 한다는 뜻
+```java
+inline fun foo(inlined: () -> Unit, noinline notInlined: () -> Unit) {
+    // ...
+}
+```
